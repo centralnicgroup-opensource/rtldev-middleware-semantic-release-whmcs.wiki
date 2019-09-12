@@ -1,0 +1,1 @@
+All you need, can be found in our [README.md](https://github.com/hexonet/semantic-release-whmcs/blob/master/README.md).
