@@ -1,0 +1,1 @@
+Have an eye on [this](https://github.com/hexonet/semantic-release-whmcs/releases) page or the auto-generated [changelog](https://github.com/hexonet/semantic-release-whmcs/blob/master/HISTORY.md).
