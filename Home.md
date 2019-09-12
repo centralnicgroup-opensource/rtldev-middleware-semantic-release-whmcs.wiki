@@ -2,4 +2,4 @@
 
 For further information concerning our products and services, please visit our [homepage](https://hexonet.net) and do not hesitate to [contact us](https://hexonet.support).
 
-![semantic-release](https://avatars0.githubusercontent.com/u/12867925?s=400&v=4)
+![semantic-release](https://avatars0.githubusercontent.com/u/12867925?s=300&v=4)
